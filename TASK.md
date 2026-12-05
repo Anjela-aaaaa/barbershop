@@ -30,7 +30,7 @@ Git #1 · Домашнее задание · История своего сай�
 Как: echo ___ > .gitignore
      git status --short
 Проверьте: папки drafts/ в статусе больше нет, появился
-           .gitignore:
+           .gitignore:e
            ?? .gitignore
            ?? SUMMARY.md
            ?? index.html
